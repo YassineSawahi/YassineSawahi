@@ -71,24 +71,19 @@ My daily driver is [Omarchy](https://omarchy.org). These are the plugins, themes
 
 <table>
 <tr>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
 <a href="https://github.com/YassineSawahi/omarchy-sovereign-theme"><img src="https://raw.githubusercontent.com/YassineSawahi/omarchy-sovereign-theme/main/preview.png" width="100%" alt="Sovereign theme"/></a><br/>
 <b><a href="https://github.com/YassineSawahi/omarchy-sovereign-theme">Sovereign</a></b><br/>
 <sub>Royal purple and gold with ruby and amethyst</sub>
 </td>
-<td align="center" valign="top" width="33%">
-<a href="https://github.com/YassineSawahi/omarchy-riso-theme"><img src="https://raw.githubusercontent.com/YassineSawahi/omarchy-riso-theme/main/preview.png" width="100%" alt="Riso theme"/></a><br/>
-<b><a href="https://github.com/YassineSawahi/omarchy-riso-theme">Riso</a></b><br/>
-<sub>Fluorescent pink and teal Risograph ink on warm newsprint</sub>
-</td>
-<td align="center" valign="top" width="33%">
+<td align="center" valign="top" width="50%">
 <a href="https://github.com/YassineSawahi/omarchy-sandstone-dark-theme"><img src="https://raw.githubusercontent.com/YassineSawahi/omarchy-sandstone-dark-theme/main/preview.png" width="100%" alt="Sandstone Dark theme"/></a><br/>
 <b><a href="https://github.com/YassineSawahi/omarchy-sandstone-dark-theme">Sandstone Dark</a></b><br/>
 <sub>Warm beige on espresso with earth-pigment accents</sub>
 </td>
 </tr>
 <tr>
-<td align="center" colspan="3">
+<td align="center" colspan="2">
 <a href="https://github.com/YassineSawahi/omarchy-king-rice"><img src="https://raw.githubusercontent.com/YassineSawahi/omarchy-king-rice/main/assets/themes.png" width="100%" alt="The king rice crown in eight Omarchy themes"/></a><br/>
 <b><a href="https://github.com/YassineSawahi/omarchy-king-rice">King rice</a></b><br/>
 <sub>A pixel-art crown beside a royal fastfetch specs panel, coloured from whichever Omarchy theme is active</sub>
