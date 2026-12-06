@@ -61,8 +61,13 @@ My daily driver is [Omarchy](https://omarchy.org). These are the plugins, themes
 <tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/YassineSawahi/omarchy-gamemode"><img src="https://raw.githubusercontent.com/YassineSawahi/omarchy-gamemode/main/preview.png" height="220" alt="omarchy-gamemode panel"/></a><br/>
-<b><a href="https://github.com/YassineSawahi/omarchy-gamemode">omarchy-gamemode</a></b> 🆕<br/>
+<b><a href="https://github.com/YassineSawahi/omarchy-gamemode">omarchy-gamemode</a></b><br/>
 <sub>Free RAM before a game: tick which apps, Docker projects and the file indexer to pause, and bring them back after</sub>
+</td>
+<td align="center" valign="middle" width="33%">
+⬇️<br/>
+<b><a href="https://github.com/YassineSawahi/omarchy-downloads">omarchy-downloads</a></b> 🆕<br/>
+<sub>A download manager in the bar, in the spirit of IDM: many connections per file, a queue with a schedule, torrents, video from pages, and a browser extension that hands downloads over</sub>
 </td>
 </tr>
 </table>
