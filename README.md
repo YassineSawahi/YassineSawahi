@@ -66,8 +66,13 @@ My daily driver is [Omarchy](https://omarchy.org). These are the plugins, themes
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/YassineSawahi/omarchy-downloads"><img src="https://raw.githubusercontent.com/YassineSawahi/omarchy-downloads/main/preview.png" height="220" alt="omarchy-downloads panel"/></a><br/>
-<b><a href="https://github.com/YassineSawahi/omarchy-downloads">omarchy-downloads</a></b> 🆕<br/>
+<b><a href="https://github.com/YassineSawahi/omarchy-downloads">omarchy-downloads</a></b><br/>
 <sub>A download manager in the bar, in the spirit of IDM: many connections per file, a queue with a schedule, torrents, video from pages, and a browser extension that hands downloads over</sub>
+</td>
+<td align="center" valign="top" width="33%">
+<a href="https://github.com/YassineSawahi/omarchy-netwatch"><img src="https://raw.githubusercontent.com/YassineSawahi/omarchy-netwatch/main/preview.png" height="220" alt="omarchy-netwatch panel"/></a><br/>
+<b><a href="https://github.com/YassineSawahi/omarchy-netwatch">omarchy-netwatch</a></b> 🆕<br/>
+<sub>Which app connects where, on OpenSnitch: a card asks before a new program goes online, known-bad lists, one-click blocks, and Claude's one-line verdict</sub>
 </td>
 </tr>
 </table>
